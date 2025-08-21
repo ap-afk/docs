@@ -6,7 +6,7 @@ function Foreground() {
   const data = [
     {desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi, quis?", filesize: ".9mb", close: true, tag: {isOpen: true, tagTitle: "Download Now", tagColor:"green"}},
      {desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi, quis?", filesize: ".9mb", close: true, tag: {isOpen: false, tagTitle: "Download Now", tagColor:"blue"}},
-     {desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi, quis?", filesize: ".9mb", close: true, tag: {isOpen: true, tagTitle: "Download Now", tagColor:"green"}}
+     {desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi, quis?", filesize: ".9mb", close: true, tag: {isOpen: true, tagTitle: "Upload", tagColor:"blue"}}
   ]
 
   
